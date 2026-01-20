@@ -1,0 +1,503 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2CD8DA27-7C43-339F-B632-58FD38A4F8FF}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>gnuspeechsa</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\samue\gnuspeech_sa\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">gnuspeechsa.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">gnuspeechsa</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\samue\gnuspeech_sa\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">gnuspeechsa.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">gnuspeechsa</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\samue\gnuspeech_sa\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">gnuspeechsa.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">gnuspeechsa</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\samue\gnuspeech_sa\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">gnuspeechsa.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">gnuspeechsa</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR="Debug";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR=\"Debug\";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/samue/gnuspeech_sa/build/Debug/gnuspeechsa.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/samue/gnuspeech_sa/build/Debug/gnuspeechsa.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR="Release";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR=\"Release\";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/samue/gnuspeech_sa/build/Release/gnuspeechsa.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/samue/gnuspeech_sa/build/Release/gnuspeechsa.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR="MinSizeRel";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR=\"MinSizeRel\";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/samue/gnuspeech_sa/build/MinSizeRel/gnuspeechsa.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/samue/gnuspeech_sa/build/MinSizeRel/gnuspeechsa.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR="RelWithDebInfo";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_DEPRECATE;CMAKE_INTDIR=\"RelWithDebInfo\";gnuspeechsa_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\samue\gnuspeech_sa\src;C:\Users\samue\gnuspeech_sa\src\rapidxml;C:\Users\samue\gnuspeech_sa\src\trm;C:\Users\samue\gnuspeech_sa\src\trm_control_model;C:\Users\samue\gnuspeech_sa\src\xml;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/samue/gnuspeech_sa/build/RelWithDebInfo/gnuspeechsa.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/samue/gnuspeech_sa/build/RelWithDebInfo/gnuspeechsa.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\samue\gnuspeech_sa\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/samue/gnuspeech_sa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/samue/gnuspeech_sa -BC:/Users/samue/gnuspeech_sa/build --check-stamp-file C:/Users/samue/gnuspeech_sa/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\samue\gnuspeech_sa\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/samue/gnuspeech_sa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/samue/gnuspeech_sa -BC:/Users/samue/gnuspeech_sa/build --check-stamp-file C:/Users/samue/gnuspeech_sa/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\samue\gnuspeech_sa\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/samue/gnuspeech_sa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/samue/gnuspeech_sa -BC:/Users/samue/gnuspeech_sa/build --check-stamp-file C:/Users/samue/gnuspeech_sa/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\samue\gnuspeech_sa\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/samue/gnuspeech_sa/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/samue/gnuspeech_sa -BC:/Users/samue/gnuspeech_sa/build --check-stamp-file C:/Users/samue/gnuspeech_sa/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;C:\Users\samue\gnuspeech_sa\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\samue\gnuspeech_sa\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\Dictionary.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\Dictionary.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\Exception.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\global.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\KeyValueFileReader.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\KeyValueFileReader.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\Log.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\Log.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\Text.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\Text.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\VocalTractModelParameterValue.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\WAVEFileWriter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\WAVEFileWriter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\apply_stress.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\apply_stress.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\check_word_list.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\check_word_list.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\clusters.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\ends_with.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\ends_with.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\final_s.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\final_s.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\ie_to_y.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\ie_to_y.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\insert_mark.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\insert_mark.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\isp_trans.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\isp_trans.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\letter_to_sound.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\letter_to_sound.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\long_medial_vowels.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\long_medial_vowels.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\mark_final_e.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\mark_final_e.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\medial_s.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\medial_s.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\medial_silent_e.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\medial_silent_e.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\member.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\member.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\stresstables.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\suffix.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\suffix.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\syllabify.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\syllabify.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\tail.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\vowel_before.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\vowel_before.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\word_to_patphone.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\letter_to_sound\word_to_patphone.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\dictionary\DictionarySearch.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\dictionary\DictionarySearch.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\dictionary\suffix_list.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\number_pronunciations.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\phonetic_string_parser\PhoneticStringParser.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\phonetic_string_parser\PhoneticStringParser.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\text_parser\abbreviations.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\text_parser\NumberParser.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\text_parser\NumberParser.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\text_parser\special_acronyms.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\en\text_parser\TextParser.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\en\text_parser\TextParser.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\rapidxml\rapidxml.hpp" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\BandpassFilter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\BandpassFilter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\FIRFilter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\FIRFilter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\NoiseFilter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\NoiseFilter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\NoiseSource.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\NoiseSource.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\RadiationFilter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\RadiationFilter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\ReflectionFilter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\ReflectionFilter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\SampleRateConverter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\SampleRateConverter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\Throat.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\Throat.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\TRMConfiguration.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\TRMConfiguration.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\Tube.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\Tube.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm\WavetableGlottalSource.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm\WavetableGlottalSource.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Category.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\DriftGenerator.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\DriftGenerator.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Controller.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Controller.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Equation.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Equation.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\EventList.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\EventList.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\FormulaSymbol.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\FormulaSymbol.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\IntonationPoint.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\IntonationPoint.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Model.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Model.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Parameter.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Posture.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\PostureList.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\PostureList.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Rule.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Rule.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Symbol.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Transition.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\Transition.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\TRMControlModelConfiguration.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\TRMControlModelConfiguration.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\XMLConfigFileReader.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\XMLConfigFileReader.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\XMLConfigFileWriter.cpp" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\trm_control_model\XMLConfigFileWriter.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\xml\RapidXmlUtil.h" />
+    <ClInclude Include="C:\Users\samue\gnuspeech_sa\src\xml\StreamXMLWriter.h" />
+    <ClCompile Include="C:\Users\samue\gnuspeech_sa\src\gnuspeech_sa_c_api.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\samue\gnuspeech_sa\build\ZERO_CHECK.vcxproj">
+      <Project>{98B361B3-BE58-33A6-95C4-998730AD7A12}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

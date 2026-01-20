@@ -1,0 +1,5 @@
+C:/Users/samue/gnuspeech_sa/build/CMakeFiles/gnuspeechsa.dir
+C:/Users/samue/gnuspeech_sa/build/CMakeFiles/gnuspeech_sa.dir
+C:/Users/samue/gnuspeech_sa/build/CMakeFiles/gnuspeech_sa_trm.dir
+C:/Users/samue/gnuspeech_sa/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/samue/gnuspeech_sa/build/CMakeFiles/ZERO_CHECK.dir

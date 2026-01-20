@@ -1,0 +1,37 @@
+Packaging Instructions for Gnuspeech NVDA Add-on
+================================================
+
+1. Build the GnuspeechSA library (DLL):
+   ------------------------------------
+   You need to build the project using CMake. Ensure you are targeting Windows.
+
+   mkdir build
+   cd build
+   cmake .. -G "Visual Studio 16 2019" -A x64  (or your preferred generator)
+   cmake --build . --config Release
+
+   This should produce `gnuspeechsa.dll` (usually in `build/Release/`).
+
+2. Assemble the Add-on:
+   --------------------
+   Go to the `nvda_addon` directory created in the project root.
+
+   a. Copy `gnuspeechsa.dll` to `nvda_addon/synthDrivers/`.
+   
+   b. Copy the `data` directory from the project root to `nvda_addon/synthDrivers/`.
+      You should end up with:
+      nvda_addon/synthDrivers/data/en/...
+
+3. Pack the Add-on:
+   ----------------
+   Zip the contents of the `nvda_addon` directory (select all files inside `nvda_addon`, right-click -> Send to -> Compressed (zipped) folder).
+   
+   Rename the zip file to `gnuspeech.nvda-addon`.
+
+4. Install:
+   --------
+   Open NVDA.
+   Tools -> Manage Add-ons -> Install...
+   Select `gnuspeech.nvda-addon`.
+   Restart NVDA.
+   Select "Gnuspeech" as the synthesizer.
